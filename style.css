@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Roboto, sans-serif;
+}
+
+.container {
+    max-width: 1024px;
+    margin: auto;
+}
+
+.flex {
+    padding: 120px 0;
+}
+
+header {
+    background-color: #1F2938;
+}
+
+.top {
+    height: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #F9FAF8;
+}
+
+.top ul {
+  list-style-type: none;
+  display: flex;
+  gap: 22px;
+}
+
+.top a {
+    text-decoration: none;
+    color: #F9FAF8;
+    letter-spacing: 1px;
+}
+
+.top a:hover {
+    text-decoration: underline;
+}
+
+header .flex {
+    display: flex;
+    justify-content: space-between;
+}
+
+header .left, header .right {
+    width: 45%;
+}
+
+header .right { 
+    background-color: rgb(109 116 125);
+    color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header .left p {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+header .left button {
+    background-color: #3882f6;
+    padding: 8px 32px;
+    border-radius: 10px;
+    color: #E5E7EB;
+    font-size: 18px;
+    font-weight: bold;
+    align-self: flex-start;
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+h1 {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.info {
+    padding-bottom: 120px;
+}
+
+h2 {
+    text-align: center;
+    padding: 50px;
+    font-size: 36px;
+}
+
+.items {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+}
+.item {
+    width: 16%;
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.items .item div {
+    border: 4px solid #3882f6 ;
+    width: 170px;
+    height: 170px;
+    border-radius: 20px;
+    margin: auto;
+}
+
+.gray {
+    background-color: #E5E7EB;;
+}
+
+.gray blockquote {
+    font-size: 36px;
+    color: 1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.gray .container {
+    padding: 0 124px;
+}
+
+.gray .author {
+    text-align: right;
+    font-weight: bold;
+    font-size: 24px;
+    padding-right: 28px;
+}
+
+.banner {
+    background-color: #3882f6;
+    color: #E5E7EB;
+    border-radius: 10px;
+    padding: 48px 124px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.banner h3 {
+    font-size: 24px;
+}
+
+.banner p {
+    font-size: 18px;
+}
+
+.banner button {
+    background-color: #3882f6;
+    padding: 4px 32px;
+    border-radius: 10px;
+    color: #E5E7EB;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid #E5E7EB;
+}
+
+footer {
+    background-color: #1F2938;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #E5E7EB;
+    font-size: 18px;
+}
