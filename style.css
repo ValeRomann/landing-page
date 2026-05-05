@@ -54,10 +54,12 @@ header {
 header .flex {
     display: flex;
     justify-content: space-between;
+    padding-top: 100px;
+    padding-bottom: 140px;
 }
 
 header .left, header .right {
-    width: 45%;
+    flex: 1;
 }
 
 header .right { 
@@ -66,11 +68,13 @@ header .right {
     display: flex;
     justify-content: center;
     align-items: center;
+    font-size: 18px;
 }
 
 header .left p {
     font-size: 18px;
     color: #E5E7EB;
+    padding-right: 10%;
 }
 
 header .left button {
